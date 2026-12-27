@@ -1,0 +1,70 @@
+.back-button {
+  margin-bottom: 14px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.details-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.details-info h1 {
+  margin: 10px 0 8px;
+}
+
+.details-price {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 14px 0;
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.quantity button {
+  border: none;
+  background: var(--surface-alt);
+  color: var(--text);
+  width: 34px;
+  height: 36px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.quantity button:hover:not(:disabled) {
+  background: var(--hover);
+}
+
+.quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quantity span {
+  min-width: 36px;
+  text-align: center;
+  font-weight: 700;
+}

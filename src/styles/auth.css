@@ -1,0 +1,38 @@
+.auth-page {
+  max-width: 440px;
+  margin: 10px auto;
+}
+
+.auth-page.wide {
+  max-width: 560px;
+}
+
+.auth-hint {
+  text-align: center;
+  margin: 16px 0 0;
+}
+
+.auth-hint + .auth-hint {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.not-found {
+  text-align: center;
+  padding: 60px 16px;
+}
+
+.code-404 {
+  font-size: 120px;
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(120deg, #2563eb, #db2777);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.not-found p {
+  margin: 0 auto 24px;
+  max-width: 420px;
+}

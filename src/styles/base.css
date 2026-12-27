@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 28px 0 14px;
+  font-size: 21px;
+}
+
+a {
+  color: var(--primary);
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.success {
+  color: var(--success);
+  background: var(--success-soft);
+  padding: 9px 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.warning {
+  color: var(--warning);
+  background: var(--warning-soft);
+  padding: 9px 12px;
+  border-radius: 8px;
+}
