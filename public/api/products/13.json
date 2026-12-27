@@ -1,0 +1,11 @@
+{
+  "id": 13,
+  "title": "Планшет Tab 11",
+  "category": "tablets",
+  "brand": "Nova",
+  "price": 199990,
+  "rating": 4.5,
+  "stock": 15,
+  "image": "/images/products/13.svg",
+  "description": "Планшет с экраном 11 дюймов для учёбы, фильмов и рисования стилусом."
+}

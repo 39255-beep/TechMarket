@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "title": "Ноутбук Student 15",
+  "category": "laptops",
+  "brand": "Aero",
+  "price": 249990,
+  "rating": 4.2,
+  "stock": 20,
+  "image": "/images/products/2.svg",
+  "description": "Недорогой ноутбук для студентов с экраном 15,6 дюйма, 8 ГБ памяти и удобной клавиатурой."
+}

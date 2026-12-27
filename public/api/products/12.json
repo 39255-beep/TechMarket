@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "title": "Часы Run Pro",
+  "category": "watches",
+  "brand": "Titan",
+  "price": 159990,
+  "rating": 4.4,
+  "stock": 10,
+  "image": "/images/products/12.svg",
+  "description": "Часы для бегунов с точным GPS и тренировочными планами."
+}

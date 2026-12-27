@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "title": "Ноутбук Aero 14",
+    "category": "laptops",
+    "brand": "Aero",
+    "price": 459990,
+    "rating": 4.8,
+    "stock": 12,
+    "image": "/images/products/1.svg",
+    "description": "Лёгкий ноутбук для учёбы и работы: экран 14 дюймов, 16 ГБ памяти, SSD 512 ГБ и до 12 часов работы от батареи."
+  },
+  {
+    "id": 2,
+    "title": "Ноутбук Student 15",
+    "category": "laptops",
+    "brand": "Aero",
+    "price": 249990,
+    "rating": 4.2,
+    "stock": 20,
+    "image": "/images/products/2.svg",
+    "description": "Недорогой ноутбук для студентов с экраном 15,6 дюйма, 8 ГБ памяти и удобной клавиатурой."
+  },
+  {
+    "id": 3,
+    "title": "Ноутбук Gamer X",
+    "category": "laptops",
+    "brand": "Titan",
+    "price": 699990,
+    "rating": 4.7,
+    "stock": 5,
+    "image": "/images/products/3.svg",
+    "description": "Игровой ноутбук с видеокартой RTX, экраном 165 Гц и мощной системой охлаждения."
+  },
+  {
+    "id": 4,
+    "title": "Смартфон Nova 12",
+    "category": "phones",
+    "brand": "Nova",
+    "price": 289990,
+    "rating": 4.7,
+    "stock": 30,
+    "image": "/images/products/4.svg",
+    "description": "Смартфон с камерой 50 Мп, экраном AMOLED 6,7 дюйма и аккумулятором 5000 мАч."
+  },
+  {
+    "id": 5,
+    "title": "Смартфон Lite A3",
+    "category": "phones",
+    "brand": "Nova",
+    "price": 89990,
+    "rating": 4.0,
+    "stock": 45,
+    "image": "/images/products/5.svg",
+    "description": "Бюджетный смартфон для звонков, мессенджеров и соцсетей."
+  },
+  {
+    "id": 6,
+    "title": "Смартфон Ultra 9",
+    "category": "phones",
+    "brand": "Titan",
+    "price": 549990,
+    "rating": 4.9,
+    "stock": 8,
+    "image": "/images/products/6.svg",
+    "description": "Флагман с тройной камерой, экраном 120 Гц и быстрой зарядкой 100 Вт."
+  },
+  {
+    "id": 7,
+    "title": "Наушники Sound Air",
+    "category": "headphones",
+    "brand": "Sonic",
+    "price": 59990,
+    "rating": 4.5,
+    "stock": 50,
+    "image": "/images/products/7.svg",
+    "description": "Беспроводные наушники с активным шумоподавлением и временем работы до 30 часов."
+  },
+  {
+    "id": 8,
+    "title": "Наушники Bass Pro",
+    "category": "headphones",
+    "brand": "Sonic",
+    "price": 79990,
+    "rating": 4.3,
+    "stock": 18,
+    "image": "/images/products/8.svg",
+    "description": "Полноразмерные наушники с мощным басом и мягкими амбушюрами."
+  },
+  {
+    "id": 9,
+    "title": "Наушники Sport",
+    "category": "headphones",
+    "brand": "Sonic",
+    "price": 29990,
+    "rating": 3.9,
+    "stock": 60,
+    "image": "/images/products/9.svg",
+    "description": "Влагозащищённые наушники для спорта с надёжным креплением."
+  },
+  {
+    "id": 10,
+    "title": "Часы Fit Band",
+    "category": "watches",
+    "brand": "Pulse",
+    "price": 24990,
+    "rating": 4.0,
+    "stock": 70,
+    "image": "/images/products/10.svg",
+    "description": "Фитнес-браслет: считает шаги, пульс, калории и следит за сном."
+  },
+  {
+    "id": 11,
+    "title": "Часы Smart 4",
+    "category": "watches",
+    "brand": "Pulse",
+    "price": 129990,
+    "rating": 4.6,
+    "stock": 25,
+    "image": "/images/products/11.svg",
+    "description": "Умные часы с GPS, NFC-оплатой и уведомлениями со смартфона."
+  },
+  {
+    "id": 12,
+    "title": "Часы Run Pro",
+    "category": "watches",
+    "brand": "Titan",
+    "price": 159990,
+    "rating": 4.4,
+    "stock": 10,
+    "image": "/images/products/12.svg",
+    "description": "Часы для бегунов с точным GPS и тренировочными планами."
+  },
+  {
+    "id": 13,
+    "title": "Планшет Tab 11",
+    "category": "tablets",
+    "brand": "Nova",
+    "price": 199990,
+    "rating": 4.5,
+    "stock": 15,
+    "image": "/images/products/13.svg",
+    "description": "Планшет с экраном 11 дюймов для учёбы, фильмов и рисования стилусом."
+  },
+  {
+    "id": 14,
+    "title": "Планшет Tab Mini",
+    "category": "tablets",
+    "brand": "Nova",
+    "price": 129990,
+    "rating": 4.1,
+    "stock": 22,
+    "image": "/images/products/14.svg",
+    "description": "Компактный планшет 8 дюймов — удобно читать и смотреть видео в дороге."
+  },
+  {
+    "id": 15,
+    "title": "Планшет Pro 13",
+    "category": "tablets",
+    "brand": "Titan",
+    "price": 489990,
+    "rating": 4.8,
+    "stock": 6,
+    "image": "/images/products/15.svg",
+    "description": "Профессиональный планшет с экраном 13 дюймов и поддержкой клавиатуры."
+  },
+  {
+    "id": 16,
+    "title": "Колонка Boom Mini",
+    "category": "headphones",
+    "brand": "Sonic",
+    "price": 34990,
+    "rating": 4.2,
+    "stock": 40,
+    "image": "/images/products/16.svg",
+    "description": "Портативная колонка с защитой от воды и 12 часами работы."
+  }
+]

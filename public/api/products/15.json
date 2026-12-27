@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "title": "Планшет Pro 13",
+  "category": "tablets",
+  "brand": "Titan",
+  "price": 489990,
+  "rating": 4.8,
+  "stock": 6,
+  "image": "/images/products/15.svg",
+  "description": "Профессиональный планшет с экраном 13 дюймов и поддержкой клавиатуры."
+}

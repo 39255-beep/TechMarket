@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Планшет Pro 13">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f5f9"/><stop offset="1" stop-color="#fef9c3"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="70" fill="#ffffff" opacity="0.25"/>
+  <circle cx="60" cy="250" r="50" fill="#ffffff" opacity="0.2"/>
+  <ellipse cx="200" cy="270" rx="120" ry="10" fill="#0f172a" opacity="0.08"/>
+  <defs><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#ca8a04"/></linearGradient></defs>
+  <rect x="80.0" y="63.60000000000001" width="240" height="172.79999999999998" rx="16" fill="#0f172a"/>
+  <rect x="90.0" y="73.60000000000001" width="220" height="152.79999999999998" rx="8" fill="url(#scr)"/>
+  <path d="M90.0 186.39999999999998 C140.0 146.39999999999998 190.0 206.39999999999998 310.0 156.39999999999998 V218.39999999999998 Q310.0 226.39999999999998 302.0 226.39999999999998 H98.0 Q90.0 226.39999999999998 90.0 218.39999999999998 Z" fill="#ffffff" opacity="0.18"/>
+  <circle cx="152.0" cy="129.264" r="21.599999999999998" fill="#ffffff" opacity="0.22"/>
+  <circle cx="315.0" cy="150" r="2.5" fill="#94a3b8"/>
+</svg>

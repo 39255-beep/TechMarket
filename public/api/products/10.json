@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "title": "Часы Fit Band",
+  "category": "watches",
+  "brand": "Pulse",
+  "price": 24990,
+  "rating": 4.0,
+  "stock": 70,
+  "image": "/images/products/10.svg",
+  "description": "Фитнес-браслет: считает шаги, пульс, калории и следит за сном."
+}

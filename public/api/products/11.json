@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "title": "Часы Smart 4",
+  "category": "watches",
+  "brand": "Pulse",
+  "price": 129990,
+  "rating": 4.6,
+  "stock": 25,
+  "image": "/images/products/11.svg",
+  "description": "Умные часы с GPS, NFC-оплатой и уведомлениями со смартфона."
+}

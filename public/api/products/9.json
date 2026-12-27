@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "title": "Наушники Sport",
+  "category": "headphones",
+  "brand": "Sonic",
+  "price": 29990,
+  "rating": 3.9,
+  "stock": 60,
+  "image": "/images/products/9.svg",
+  "description": "Влагозащищённые наушники для спорта с надёжным креплением."
+}

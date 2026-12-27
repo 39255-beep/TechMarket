@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "title": "Ноутбук Gamer X",
+  "category": "laptops",
+  "brand": "Titan",
+  "price": 699990,
+  "rating": 4.7,
+  "stock": 5,
+  "image": "/images/products/3.svg",
+  "description": "Игровой ноутбук с видеокартой RTX, экраном 165 Гц и мощной системой охлаждения."
+}

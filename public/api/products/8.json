@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "title": "Наушники Bass Pro",
+  "category": "headphones",
+  "brand": "Sonic",
+  "price": 79990,
+  "rating": 4.3,
+  "stock": 18,
+  "image": "/images/products/8.svg",
+  "description": "Полноразмерные наушники с мощным басом и мягкими амбушюрами."
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Смартфон Ultra 9">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffedd5"/><stop offset="1" stop-color="#fef3c7"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="70" fill="#ffffff" opacity="0.25"/>
+  <circle cx="60" cy="250" r="50" fill="#ffffff" opacity="0.2"/>
+  <ellipse cx="200" cy="270" rx="120" ry="10" fill="#0f172a" opacity="0.08"/>
+  <defs><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#eab308"/></linearGradient></defs>
+  <rect x="148" y="36" width="104" height="228" rx="22" fill="#0f172a"/>
+  <rect x="156" y="44" width="88" height="212" rx="16" fill="url(#scr)"/>
+  <path d="M156 190 C180 160 210 210 244 170 V240 Q244 256 228 256 H172 Q156 256 156 240 Z" fill="#ffffff" opacity="0.18"/>
+  <circle cx="200" cy="120" r="26" fill="#ffffff" opacity="0.22"/>
+  <rect x="186" y="52" width="28" height="8" rx="4" fill="#0f172a"/>
+</svg>

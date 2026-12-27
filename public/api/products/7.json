@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "title": "Наушники Sound Air",
+  "category": "headphones",
+  "brand": "Sonic",
+  "price": 59990,
+  "rating": 4.5,
+  "stock": 50,
+  "image": "/images/products/7.svg",
+  "description": "Беспроводные наушники с активным шумоподавлением и временем работы до 30 часов."
+}

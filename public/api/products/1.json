@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "title": "Ноутбук Aero 14",
+  "category": "laptops",
+  "brand": "Aero",
+  "price": 459990,
+  "rating": 4.8,
+  "stock": 12,
+  "image": "/images/products/1.svg",
+  "description": "Лёгкий ноутбук для учёбы и работы: экран 14 дюймов, 16 ГБ памяти, SSD 512 ГБ и до 12 часов работы от батареи."
+}

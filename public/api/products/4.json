@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "title": "Смартфон Nova 12",
+  "category": "phones",
+  "brand": "Nova",
+  "price": 289990,
+  "rating": 4.7,
+  "stock": 30,
+  "image": "/images/products/4.svg",
+  "description": "Смартфон с камерой 50 Мп, экраном AMOLED 6,7 дюйма и аккумулятором 5000 мАч."
+}

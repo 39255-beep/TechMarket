@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "title": "Смартфон Ultra 9",
+  "category": "phones",
+  "brand": "Titan",
+  "price": 549990,
+  "rating": 4.9,
+  "stock": 8,
+  "image": "/images/products/6.svg",
+  "description": "Флагман с тройной камерой, экраном 120 Гц и быстрой зарядкой 100 Вт."
+}

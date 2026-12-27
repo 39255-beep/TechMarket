@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "title": "Смартфон Lite A3",
+  "category": "phones",
+  "brand": "Nova",
+  "price": 89990,
+  "rating": 4.0,
+  "stock": 45,
+  "image": "/images/products/5.svg",
+  "description": "Бюджетный смартфон для звонков, мессенджеров и соцсетей."
+}
